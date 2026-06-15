@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sistema de Usuarios</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <h1>Sistema de Registro</h1>
+
+    <div class="form">
+      <input type="text" id="nombre" placeholder="Nombre">
+      <input type="email" id="email" placeholder="Email">
+      <input type="number" id="comision" placeholder="Comisión">
+
+      <button onclick="agregarUsuario()">Registrar</button>
+    </div>
+
+    <h2>Lista de usuarios</h2>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Nombre</th>
+          <th>Email</th>
+          <th>Comisión</th>
+          <th>Acción</th>
+        </tr>
+      </thead>
+
+      <tbody id="tablaUsuarios"></tbody>
+    </table>
+
+    <h3>Total comisionado: <span id="total">0</span></h3>
+
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
